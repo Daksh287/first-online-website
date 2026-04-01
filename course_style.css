@@ -1,0 +1,79 @@
+body{
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgb(109, 54, 160);
+    color: aliceblue;
+}
+header{
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(7, 7, 71);
+}
+header h1{
+    margin: 0;
+    color: aqua;
+}
+.back-btn{
+    margin: 20px;
+    padding: 10px 20px;
+    background-color: yellow;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    display: inline-block;
+
+}
+.container{
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit ,minmax(220px ,1fr));
+    gap: 25px;
+    padding: 40px;
+}
+.card{
+    background-color: #06225f;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 13px 20px rgb(8, 8, 19);
+    transition: 0.3s;
+    
+}
+.card:hover{
+    transform: translate(-15px);
+
+}
+.card img{
+    width: 100%;
+    height: 180px;
+}
+.card-container{
+    padding: 20px;
+}
+.card h3{
+    margin: 0 0 10px;
+}
+.card p{
+    font-size: 14px;
+    color: aqua;
+}
+.btn{
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #fff;
+    color: #06225f;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 10px 10px;
+}
+.btn:hover{
+    background-color: #0d8d5c;
+}
+footer{
+    background-color: bisque;
+    text-align: center;
+    padding: 15px;
+    color: black;
+    margin-top: 20px;
+}
